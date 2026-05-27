@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Rengginang Lezat</title>
+    <style>
+        /* --- RESET --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #fff8e7;
+            color: #333;
+        }
+
+        /* --- HEADER --- */
+        header {
+            background: #d4a373;
+            padding: 15px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+            color: #5c3d2e;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 25px;
+            list-style: none;
+        }
+
+        nav a {
+            color: #5c3d2e;
+            font-weight: 600;
+        }
+
+        nav a:hover {
+            color: #fff;
+        }
+
+        /* --- HERO --- */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=1200');
+            background-size: cover;
+            background-position: center;
+            height: 350px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            background: #d4a373;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 30px;
+            font-weight: bold;
+            display: inline-block;
+        }
+
+        .btn:hover {
+            background: #b08968;
+        }
+
+        /* --- KONTEN --- */
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #5c3d2e;
+            font-size: 28px;
+            margin-bottom: 30px;
+        }
+
+        /* --- PRODUK --- */
+        .grid-produk {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 30px;
+        }
+
+        .produk {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .produk:hover {
+            transform: translateY(-8px);
+        }
+
+        .produk img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .info {
+            padding: 20px;
+        }
+
+        .nama {
+            font-size: 18px;
+            font-weight: bold;
+            color: #5c3d2e;
+            margin-bottom: 8px;
+        }
+
+        .harga {
+            font-size: 20px;
+            color: #d4a373;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        /* --- TENTANG --- */
+        .tentang {
+            background: #faedcd;
+            padding: 50px 20px;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .tentang p {
+            max-width: 700px;
+            margin: 0 auto;
+            font-size: 16px;
+            color: #5c3d2e;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background: #5c3d2e;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 30px;
+        }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .hero h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">🍘 RENGGINANG D'Nita</div>
+        <nav>
+            <ul>
+                <li><a href="#">Beranda</a></li>
+                <li><a href="#produk">Produk</a></li>
+                <li><a href="#tentang">Tentang</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <h1>Rengginang Crispy & Lezat</h1>
+        <p>Jajanan tradisional khas Sumatera yang renyah dan gurih</p>
+        <a href="#produk" class="btn">Pesan Sekarang</a>
+    </section>
+
+    <!-- PRODUK -->
+    <section id="produk" class="container">
+        <h2>Koleksi Rengginang</h2>
+        
+        <div class="grid-produk">
+            <!-- Produk 1 -->
+            <div class="produk">
+                <img src="https://img-global.cpcdn.com/recipes/36994ea7f8a9c801/1200x630cq70/photo.jpg" alt="Rengginang Polos">
+                <div class="info">
+                    <div class="nama">Rengginang Polos</div>
+                    <div class="harga">Rp 15.000/pack</div>
+                    <a href="#" class="btn">Beli</a>
+                </div>
+            </div>
+
+            <!-- Produk 2 -->
+            <div class="produk">
+                <img src="https://down-id.img.susercontent.com/file/sg-11134201-22120-g5r20adb3jlv17?w=400" alt="Rengginang Pedas">
+                <div class="info">
+                    <div class="nama">Rengginang Pedas</div>
+                    <div class="harga">Rp 18.000/pack</div>
+                    <a href="#" class="btn">Beli</a>
+                </div>
+            </div>
+
+            <!-- Produk 3 -->
+            <div class="produk">
+                <img src="https://down-id.img.susercontent.com/file/id-11134207-7quky-lhm4y87iv73dd9?w=400" alt="Rengginang Udang">
+                <div class="info">
+                    <div class="nama">Rengginang Udang</div>
+                    <div class="harga">Rp 22.000/pack</div>
+                    <a href="#" class="btn">Beli</a>
+                </div>
+            </div>
+
+            <!-- Produk 4 -->
+            <div class="produk">
+                <img src="https://down-id.img.susercontent.com/file/id-11134207-7rasm-m0vtyee3krif76?w=400" alt="Rengginang Mix">
+                <div class="info">
+                    <div class="nama">Rengginang Mix</div>
+                    <div class="harga">Rp 25.000/pack</div>
+                    <a href="#" class="btn">Beli</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TENTANG -->
+    <section id="tentang" class="tentang">
+        <h2>Tentang Rengginang</h2>
+        <p>
+            Rengginang adalah makanan tradisional khas Sumatera Barat yang terbuat dari beras ketan 
+            yang difermentasi kemudian dipanggang hingga menjadi kerupuk yang renyah. Kami menyajikan 
+            rengginang fres dan crispy langsung dari dapur tradisional.
+        </p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; Toko Rengginang </p>
+        <p>📍 Jl. Seroja I Lingkungan IV</p>
+        <p>📞 WA: 0812-3456-7890</p>
+    </footer>
+
+</body>
+</html>
